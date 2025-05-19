@@ -27,15 +27,5 @@ Request
 
 # DeleteUserById
 Delete From Users Collection by Object ID
-* Method: GET
+* Method: DELETE
 * Route: api/users/<object_id>
-
-# UpdateUserById
-* Method: PATCH
-* Route: api/users/<object_id>
-
-Request
-* name (string)
-* email (string)
-* birthday (date)
-* timezone (string)
