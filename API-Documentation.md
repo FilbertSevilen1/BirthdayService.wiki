@@ -1,8 +1,5 @@
 # CreateUser
-Insert new User data to Users Collection.
-
-# GetUserById
-Get User Data From Users Collection by Object ID
+Create User Data to Users Collection
 * Method: POST
 * Route: api/users
 
