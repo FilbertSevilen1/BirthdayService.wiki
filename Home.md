@@ -1,1 +1,1 @@
-Welcome to the BirthdayService wiki!
+Welcome to the BirthdayService API wiki!
