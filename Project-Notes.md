@@ -1,13 +1,12 @@
 # Using node-cron
-![image](https://github.com/user-attachments/assets/ff8f1b49-cb6f-40df-8f39-33decf738ec1)
-
-In this project, node-cron is used to schedule the birthday message that will send to user at 9AM of their birthday.
+![image](https://github.com/user-attachments/assets/8760f8de-0078-448f-af54-74c1e2a279b3)
+In this project, node-cron is used to schedule the birthday message that will send to user at 9AM of their birthday. The function will be called every hour.
 
 # Birthday Message Logic
 ## functions/sendBirthdayMessage.js
 ![image](https://github.com/user-attachments/assets/e77eaa83-43a0-459f-8874-f11b78dcfa5b)
 
-To determine if any user is birthday, it filters users to check if in range of 1 day before and after from current time in GMT to prevent the function to read all users data, then the user’s birthday from the data will be converted based on their time zone to time in GMT.  The message will be send using console.log with this message below at 9AM on their birthday:
+To determine if any user is birthday, it filters users to check if any user is having birthday at that day. The message will be send using console.log with this message below at 9AM on their birthday:
 
 `Happy birthday to Filbert ([sevilenfilbert@gmail.com](mailto:sevilenfilbert@gmail.com))`
 
@@ -53,8 +52,8 @@ In this project, jest is used for unit testing of the API, it works by mocking t
 ![image](https://github.com/user-attachments/assets/1e3449e3-9040-4088-8b6a-6e92ff7ee5fd)
 
 ### Functions/sendBirthdayMessage.test.js
-![image](https://github.com/user-attachments/assets/ec53e975-8047-4b8a-9807-f9d71b523d0d)
-![image](https://github.com/user-attachments/assets/b713de6e-d436-4418-ae08-850d6aebbcce)
+![image](https://github.com/user-attachments/assets/7905c9f6-a640-4c31-8408-85169485503d)
+![image](https://github.com/user-attachments/assets/5c32f93a-ef96-445e-83de-0e6ba5d7e5b1)
 
 # MongoDB Users Collection
 ![image](https://github.com/user-attachments/assets/b439f017-5e41-43e9-a072-b17a6f518d3d)
