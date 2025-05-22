@@ -4,7 +4,9 @@ In this project, node-cron is used to schedule the birthday message that will se
 
 # Birthday Message Logic
 ## functions/sendBirthdayMessage.js
-![image](https://github.com/user-attachments/assets/e77eaa83-43a0-459f-8874-f11b78dcfa5b)
+![image](https://github.com/user-attachments/assets/f9133ff7-5f43-4df4-94c2-38287f63cc79)
+![image](https://github.com/user-attachments/assets/8259ee9e-3975-4745-a092-a9b0affa748b)
+
 
 To determine if any user is birthday, it filters users to check if any user is having birthday at that day. The message will be send using console.log with this message below at 9AM on their birthday:
 
